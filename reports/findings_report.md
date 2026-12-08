@@ -1,5 +1,5 @@
 # Analyse de l'Inclusion Financière en Afrique Subsaharienne
-### Données Kiva.org : 171 391 prêts | 28 pays | 2014–2019
+### Données Kiva.org (jeu public Kaggle) : 171 391 prêts | 28 pays
 
 **Auteur :** Ronald Dossou-Kohi | ISE Statisticien | Data Analyst  
 **Outils :** Python · SQL · Power BI  
@@ -152,7 +152,7 @@ Classification par profil d'impact :
 | 20 pays absents (sans Field Partners) | Fort | Dans l'analyse géographique |
 | `is_fully_funded` ≠ remboursement réel | Critique | Dans la modélisation |
 | IMP : match exact = 9.2% seulement | Modéré | Dans l'analyse MPI |
-| Données 2014-2019 : pas de données récentes | Modéré | Dans les recommandations |
+| Jeu public figé, non mis à jour : pas de données récentes | Modéré | Dans les recommandations |
 
 ---
 
