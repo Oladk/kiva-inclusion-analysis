@@ -1,0 +1,38 @@
+,value
+loans,171399
+countries,29
+amount_requested_usd,133619250.0
+first_post,2014-01-01
+last_post,2017-07-26
+borrowers,508690
+share_women_borrowers,0.7331164363364722
+share_fully_funded,0.9361300298634309
+loans_still_raising_excluded,1961
+direct_loans_without_partner,8372
+direct_loans_amount_usd,1632775.0
+countries_without_poverty_data,"CAF, ERI, GNQ, SOM"
+poor_in_ssa_millions,447.4490598880001
+share_poor_in_countries_without_kiva,0.1620061678353837
+rank_corr_money_poor_without_kenya,0.36446886446886445
+p_value_money_poor_without_namibia,0.08033330749647076
+p_value_money_poor,0.030018644952579936
+partial_corr_money_partners_given_population,0.7033365695156695
+partial_corr_money_poor_given_population,-0.08190356731765021
+corr_partners_2014_money_2016_17,0.7760144844011023
+kenya_share_loans,0.44258247530993905
+nga_cod_share_loans,0.07709953071373538
+nga_cod_share_borrowers,0.1108035910993611
+three_countries_with_most_poor,"NGA, COD, TZA"
+trend_months,janvier à juillet de chaque année
+agri_share_money_all,0.26810583055959375
+agri_share_jobs_weighted_by_money,0.5667778135365885
+agri_share_jobs_weighted_by_population,0.5015057973987589
+food_sector_share_money,0.27805144094133144
+share_money_top5_partners,0.3335821747240761
+partners,154
+regional_rows_matched,0.7735775526110679
+regional_amount_not_kiva_specific,0.9042337337830784
+countries_regional_test,24
+countries_lending_in_less_poor_regions,17
+wilcoxon_p_regional,0.015044927597045898
+sign_test_p_regional,0.06391465663909912

@@ -1,0 +1,352 @@
+{
+ "meta": {
+  "title": "Microcrédit Kiva en Afrique subsaharienne : où va l'argent ?",
+  "author": "Ronald Oladé Dossou-Kohi",
+  "footer": "Microcrédit Kiva en Afrique subsaharienne | données publiques Kiva et Banque mondiale | décembre 2026"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "Microcrédit Kiva en Afrique : l'argent va avec les partenaires, pas avec la pauvreté",
+   "subtitle": "Allocation de 171 399 prêts Kiva dans 29 pays d'Afrique subsaharienne, comparée à la pauvreté et à l'emploi (2014 à 2017)",
+   "note": "Étude personnelle sur données publiques, réalisée comme une mission de conseil fictive. Ronald Oladé Dossou-Kohi, décembre 2026."
+  },
+  {
+   "type": "stats",
+   "title": "Quatre chiffres résument la réponse",
+   "stats": [
+    {
+     "value": "26 %",
+     "label": "de l'argent Kiva va au Kenya, qui compte 5 % des pauvres des pays servis",
+     "tone": "focus"
+    },
+    {
+     "value": "35 %",
+     "label": "des pauvres vivent au Nigeria et en RD Congo, qui reçoivent 10 % de l'argent",
+     "tone": "focus"
+    },
+    {
+     "value": "0,78",
+     "label": "corrélation de rang entre l'argent reçu par pays et son nombre de partenaires (taux de pauvreté : 0,14)",
+     "tone": "nuit"
+    },
+    {
+     "value": "27 %",
+     "label": "de l'argent va à l'agriculture, qui fait vivre environ 50 % des travailleurs",
+     "tone": "nuit"
+    }
+   ],
+   "takeaway": "Les prêteurs financent presque tout ce qui est publié. Le volume par pays dépend donc des partenaires que Kiva y a retenus et de ce qu'ils sont autorisés à publier : c'est là qu'un bailleur peut agir."
+  },
+  {
+   "type": "twocol",
+   "title": "La question du bailleur et le périmètre de l'étude",
+   "left": {
+    "heading": "Questions",
+    "bullets": [
+     "L'argent va-t-il aux pays qui comptent le plus de pauvres ?",
+     "Si non, qu'est-ce qui décide de sa répartition ?",
+     "Les secteurs financés correspondent-ils aux emplois ?",
+     "Où mettre le prochain financement, et quel chiffre suivre ?"
+    ]
+   },
+   "right": {
+    "heading": "Périmètre et sources",
+    "bullets": [
+     "171 399 prêts publiés sur Kiva, de janvier 2014 à juillet 2017",
+     "29 pays d'Afrique subsaharienne, 133,6 millions de dollars demandés",
+     "Banque mondiale : pauvreté à 3,00 $ par jour (PPA 2021), population, emploi agricole",
+     "Indice de pauvreté régional (MPI) publié avec les données Kiva"
+    ]
+   },
+   "source": "Sources : Kiva, Data Science for Good (Kaggle, CC0), prêts publiés de janvier 2014 à juillet 2017 ; Banque mondiale (pauvreté à 3,00 $ par jour en PPA 2021, population, emploi) ; calculs de l'auteur."
+  },
+  {
+   "type": "chart",
+   "title": "Le Kenya reçoit 26 % de l'argent pour 5 % des pauvres ; le Nigeria et la RD Congo sont très en dessous",
+   "chart": {
+    "kind": "barH",
+    "pct": true,
+    "labels": [
+     "Afrique du Sud",
+     "Madagascar",
+     "Kenya",
+     "Mozambique",
+     "Ouganda",
+     "Tanzanie",
+     "RD Congo",
+     "Nigeria"
+    ],
+    "series": [
+     {
+      "name": "Part des pauvres",
+      "values": [
+       0.042,
+       0.046,
+       0.047,
+       0.053,
+       0.06,
+       0.071,
+       0.171,
+       0.182
+      ],
+      "tone": "neutre"
+     },
+     {
+      "name": "Part de l'argent Kiva",
+      "values": [
+       0.004,
+       0.009,
+       0.259,
+       0.015,
+       0.115,
+       0.051,
+       0.084,
+       0.017
+      ],
+      "tone": "focus"
+     }
+    ]
+   },
+   "heading": "Ce qu'il faut retenir",
+   "bullets": [
+    "Par personne pauvre et sur 3,5 ans, le Kenya reçoit 1,95 $, le Nigeria 0,03 $ : 60 fois moins.",
+    "16 % des pauvres de la région vivent dans un pays sans aucun prêt Kiva : Éthiopie (34 millions), Niger (12), Angola (11).",
+    "Les 3 pays aux plus de pauvres (Nigeria, RD Congo, Tanzanie) passent de 18 % de l'argent en 2014 à environ 13 % depuis 2015 (janvier à juillet de chaque année)."
+   ],
+   "source": "Sources : Kiva, Data Science for Good (Kaggle, CC0), prêts publiés de janvier 2014 à juillet 2017 ; Banque mondiale (pauvreté à 3,00 $ par jour en PPA 2021, population, emploi) ; calculs de l'auteur. 8 pays servis qui comptent le plus de pauvres. Pas de taux de pauvreté pour CAF, ERI, GNQ, SOM."
+  },
+  {
+   "type": "chart",
+   "title": "L'argent va avec le nombre de partenaires, pas avec le taux de pauvreté",
+   "chart": {
+    "kind": "barH",
+    "format": "0.00",
+    "labels": [
+     "Part des adultes avec un compte",
+     "Taux de pauvreté",
+     "Nombre de pauvres (moins de 3,00 $ par jour)",
+     "Population",
+     "Nombre de partenaires Kiva dans le pays"
+    ],
+    "series": [
+     {
+      "name": "Corrélation",
+      "values": [
+       0.09,
+       0.14,
+       0.41,
+       0.49,
+       0.78
+      ]
+     }
+    ],
+    "highlight": [
+     "Nombre de partenaires Kiva dans le pays"
+    ],
+    "valMin": 0,
+    "valMax": 1
+   },
+   "heading": "Ce qu'il faut retenir",
+   "bullets": [
+    "Corrélation de rang sur 28 pays : 0,78 avec les partenaires, 0,14 avec le taux de pauvreté.",
+    "À population égale, le lien avec les partenaires tient (0,70) ; celui avec le nombre de pauvres disparaît (-0,08).",
+    "Le Kenya compte 43 partenaires ; le Nigeria et la RD Congo, 3 chacun.",
+    "Les partenaires présents en 2014 annoncent l'argent de 2016 et 2017 (0,78)."
+   ],
+   "source": "Sources : Kiva, Data Science for Good (Kaggle, CC0), prêts publiés de janvier 2014 à juillet 2017 ; Banque mondiale (pauvreté à 3,00 $ par jour en PPA 2021, population, emploi) ; calculs de l'auteur. Corrélation de Spearman ; en orange, le seul facteur nettement lié."
+  },
+  {
+   "type": "table",
+   "title": "Les prêteurs financent presque tout ce qui est publié : le volume se joue en amont",
+   "header": [
+    "Pays",
+    "Prêts publiés",
+    "Entièrement financés",
+    "Prêt moyen",
+    "Part des pauvres",
+    "Part de l'argent"
+   ],
+   "colW": [
+    1.8,
+    1.4,
+    1.6,
+    1.4,
+    1.4,
+    1.4
+   ],
+   "rows": [
+    [
+     "Kenya",
+     "75 002",
+     "94 %",
+     "457 $",
+     "5 %",
+     "26 %"
+    ],
+    [
+     "Ouganda",
+     "20 349",
+     "89 %",
+     "748 $",
+     "6 %",
+     "12 %"
+    ],
+    [
+     "Nigeria",
+     "10 029",
+     "91 %",
+     "217 $",
+     "18 %",
+     "2 %"
+    ],
+    [
+     "Rwanda",
+     "6 703",
+     "92 %",
+     "2 460 $",
+     "2 %",
+     "12 %"
+    ],
+    [
+     "Mali",
+     "6 635",
+     "92 %",
+     "1 353 $",
+     "2 %",
+     "7 %"
+    ],
+    [
+     "Togo",
+     "5 607",
+     "99 %",
+     "265 $",
+     "1 %",
+     "1 %"
+    ]
+   ],
+   "source": "Sources : Kiva, Data Science for Good (Kaggle, CC0), prêts publiés de janvier 2014 à juillet 2017 ; Banque mondiale (pauvreté à 3,00 $ par jour en PPA 2021, population, emploi) ; calculs de l'auteur. Ensemble de la région : 94 % des prêts entièrement financés ; 1 961 prêts publiés dans les 30 derniers jours, encore en collecte, sont exclus."
+  },
+  {
+   "type": "chart",
+   "title": "L'agriculture fait vivre environ la moitié des travailleurs mais reçoit 27 % de l'argent",
+   "chart": {
+    "kind": "barH",
+    "pct": true,
+    "labels": [
+     "Ghana",
+     "Tanzanie",
+     "Sénégal",
+     "Mali",
+     "RD Congo",
+     "Ouganda",
+     "Rwanda",
+     "Kenya"
+    ],
+    "series": [
+     {
+      "name": "Part des emplois dans l'agriculture",
+      "values": [
+       0.434,
+       0.664,
+       0.333,
+       0.623,
+       0.602,
+       0.718,
+       0.547,
+       0.525
+      ],
+      "tone": "neutre"
+     },
+     {
+      "name": "Part de l'argent Kiva à l'agriculture",
+      "values": [
+       0.111,
+       0.076,
+       0.18,
+       0.585,
+       0.039,
+       0.235,
+       0.144,
+       0.51
+      ],
+      "tone": "focus"
+     }
+    ]
+   },
+   "heading": "Ce qu'il faut retenir",
+   "bullets": [
+    "Au Kenya et au Mali, de grands partenaires font surtout du crédit agricole ; au Nigeria, l'agriculture reçoit même plus que sa part des emplois.",
+    "En RD Congo et en Tanzanie, elle reçoit moins de 8 % de l'argent.",
+    "46 % de l'argent agricole se rembourse en une fois, souvent après la récolte, contre 3 % ailleurs."
+   ],
+   "source": "Sources : Kiva, Data Science for Good (Kaggle, CC0), prêts publiés de janvier 2014 à juillet 2017 ; Banque mondiale (pauvreté à 3,00 $ par jour en PPA 2021, population, emploi) ; calculs de l'auteur. 8 pays qui reçoivent le plus d'argent Kiva. Emplois agricoles : 50 % pondérés par la population, 57 % par l'argent. Le secteur « Alimentation » (28 % de l'argent) inclut du commerce de produits agricoles : la comparaison est approchée."
+  },
+  {
+   "type": "table",
+   "title": "Quatre actions pour rapprocher l'argent des besoins",
+   "header": [
+    "Action",
+    "Pour qui",
+    "Délai",
+    "Indicateur de suivi"
+   ],
+   "colW": [
+    4.2,
+    1.7,
+    0.9,
+    2.2
+   ],
+   "rows": [
+    [
+     "1. Demander à Kiva pourquoi le Nigeria et la RD Congo n'ont que 3 partenaires (choix des partenaires, plafonds, risque pays), puis financer l'arrivée de partenaires là où le frein est l'absence de candidats",
+     "Bailleur, Kiva",
+     "6 à 12 mois",
+     "Partenaires actifs par pays"
+    ],
+    [
+     "2. Suivre chaque trimestre la part de l'argent divisée par la part des pauvres, pays par pays",
+     "Bailleur",
+     "3 mois",
+     "Ratio argent / pauvres"
+    ],
+    [
+     "3. Soutenir en priorité les partenaires qui ont un produit agricole, remboursable en une fois à la récolte",
+     "Bailleur, partenaires",
+     "6 mois",
+     "Part de l'argent à l'agriculture"
+    ],
+    [
+     "4. Demander aux partenaires le lieu de chaque prêt avant de conclure sur les régions les plus pauvres",
+     "Bailleur, partenaires",
+     "3 mois",
+     "Part des prêts géolocalisés"
+    ]
+   ],
+   "fontSize": 11,
+   "source": "Recommandations formulées pour une mission fictive ; à prioriser avec le client selon ses moyens."
+  },
+  {
+   "type": "bullets",
+   "title": "Limites de l'étude et prochaines étapes",
+   "bullets": [
+    {
+     "text": "Limites",
+     "bold": true
+    },
+    "La pauvreté mesure un besoin de revenu, pas un besoin de crédit : les plus pauvres ne veulent pas tous s'endetter.",
+    "Kiva n'est qu'une partie du microcrédit en Afrique ; d'autres financeurs peuvent combler les écarts.",
+    "Kiva choisit ses partenaires et fixe leurs plafonds ; les données publiques ne disent pas si le frein est ce choix ou l'absence de candidats.",
+    "Liens observés entre 28 pays, pas des causes : l'argent peut aussi attirer des partenaires.",
+    "Données arrêtées en juillet 2017 ; à l'intérieur des pays, les données publiques ne donnent qu'un indice.",
+    {
+     "text": "Prochaines étapes",
+     "bold": true
+    },
+    "Obtenir de Kiva les données récentes et le lieu des prêts, puis refaire l'analyse par région.",
+    "Mesurer la concentration du portefeuille par pays et par partenaire (cas 2)."
+   ],
+   "source": "Sources : Kiva, Data Science for Good (Kaggle, CC0), prêts publiés de janvier 2014 à juillet 2017 ; Banque mondiale (pauvreté à 3,00 $ par jour en PPA 2021, population, emploi) ; calculs de l'auteur."
+  }
+ ]
+}

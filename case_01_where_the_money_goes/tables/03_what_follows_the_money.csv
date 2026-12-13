@@ -1,0 +1,6 @@
+what,rank_correlation,p_value,countries
+Nombre de partenaires Kiva dans le pays,0.779,0.0,28
+Population,0.4855,0.0088,28
+"Nombre de pauvres (moins de 3,00 $ par jour)",0.4105,0.03,28
+Part des adultes avec un compte,0.0903,0.6476,28
+Taux de pauvreté,0.1445,0.4632,28

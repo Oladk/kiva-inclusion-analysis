@@ -1,9 +1,11 @@
 # Analyse de l'Inclusion Financière : Afrique Subsaharienne
-### Données Kiva.org (jeu public Kaggle) | 171 391 prêts | 28 pays
+### Données Kiva.org (jeu public Kaggle) | 171 399 prêts | 29 pays | janvier 2014 à juillet 2017
 
 **Auteur :** Ronald Dossou-Kohi | ISE Statisticien | Data Analyst  
 **Stack :** Python · SQL · Power BI · Git  
-**Statut :**  Terminé
+**Statut :** repris en études de cas
+
+**Cas 1 : [l'argent Kiva va avec les partenaires, pas avec la pauvreté](case_01_where_the_money_goes/)** : le Kenya reçoit 26 % de l'argent et compte 5 % des pauvres des pays servis ; le Nigeria et la RD Congo comptent 35 % des pauvres et reçoivent 10 %. Note d'une page en PDF pour un bailleur, support PowerPoint, tableaux et graphiques reproductibles.
 
 ---
 
@@ -30,6 +32,8 @@ et produire des recommandations actionnables pour les IMF et les bailleurs.
 | F5 | Gap de genre faible en volume | 70.1% nombre vs 70.7% volume |
 | F6 | Prêts féminins financés 44% plus vite | 9.2j vs 13.3j |
 | F7 | Taille du prêt = déterminant #1 | AUC Random Forest = 0.866 |
+
+Ces 7 constats datent du premier rapport. Le [cas 1](case_01_where_the_money_goes/) repart des données brutes et ne retrouve pas plusieurs de ses chiffres (F2 notamment) : c'est le cas 1 qu'il faut citer. Le reste du rapport sera revu.
 
 **Rapport complet :** [reports/findings_report.md](reports/findings_report.md)
 

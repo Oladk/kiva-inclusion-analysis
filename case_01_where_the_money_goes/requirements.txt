@@ -1,0 +1,6 @@
+# Versions testées pour le cas 1 (Python 3.14.7)
+pandas==3.0.5
+numpy==2.5.2
+scipy==1.18.1
+matplotlib==3.11.1
+kaggle==2.2.4
