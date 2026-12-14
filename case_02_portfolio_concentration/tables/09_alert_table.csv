@@ -1,0 +1,15 @@
+indicator,who,value,limit,higher_is_bad,status
+Premier pays,KEN,0.2459,0.2,True,Dépassement
+Premier partenaire,Urwego Opportunity Bank,0.1273,0.1,True,Dépassement
+Les 5 premiers partenaires,,0.3661,0.4,True,Vigilance
+Première monnaie,KES,0.2354,0.25,True,Vigilance
+Nombre équivalent de partenaires,,22.6675,15.0,False,Conforme
+Pays porté par un seul partenaire,KEN : One Acre Fund,0.2406,0.6,True,Conforme
+Pays porté par un seul partenaire,RWA : Urwego Opportunity Bank,0.7227,0.6,True,Dépassement
+Pays porté par un seul partenaire,COD : Hekima,0.7597,0.6,True,Dépassement
+Pays porté par un seul partenaire,UGA : HOFOKAM,0.4996,0.6,True,Vigilance
+Pays porté par un seul partenaire,MLI : Réseau de Micro-institutions de Croissance de Revenus (RMCR),0.9968,0.6,True,Dépassement
+Pays porté par un seul partenaire,SEN : CAURIE Microfinance,0.9019,0.6,True,Dépassement
+Pays porté par un seul partenaire,GHA : ID Ghana,0.602,0.6,True,Dépassement
+Pays porté par un seul partenaire,TZA : Tujijenge Tanzania,0.8157,0.6,True,Dépassement
+Pays porté par un seul partenaire,SLE : Association for Rural Development (ARD),0.4583,0.6,True,Conforme

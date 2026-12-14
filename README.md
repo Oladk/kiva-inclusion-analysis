@@ -7,6 +7,8 @@
 
 **Cas 1 : [l'argent Kiva va avec les partenaires, pas avec la pauvreté](case_01_where_the_money_goes/)** : le Kenya reçoit 26 % de l'argent et compte 5 % des pauvres des pays servis ; le Nigeria et la RD Congo comptent 35 % des pauvres et reçoivent 10 %. Note d'une page en PDF pour un bailleur, support PowerPoint, tableaux et graphiques reproductibles.
 
+**Cas 2 : [le risque de concentration se cache dans les pays](case_02_portfolio_concentration/)** : au total, le portefeuille vaut 22,7 partenaires de même taille, mais 45 % de l'argent est dans 6 pays où un seul partenaire porte plus de 60 % de l'argent du pays ; le Kenya (24,6 %) et un partenaire rwandais (12,7 %) dépassent les seuils proposés. Note d'une page pour un comité des risques, support PowerPoint, tableau de suivi Excel.
+
 ---
 
 ## Contexte

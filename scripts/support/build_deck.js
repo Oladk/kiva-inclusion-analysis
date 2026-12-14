@@ -30,6 +30,7 @@ pres.layout = "LAYOUT_16x9"; // 10 x 5.625 pouces
 pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
 pres.author = spec.meta.author;
 pres.title = spec.meta.title;
+pres.subject = spec.meta.subject || spec.meta.title;
 const C = pres.SchemeColor;
 
 pres.defineSlideMaster({
@@ -66,7 +67,12 @@ function puces(items, opts = {}) {
 
 function graphique(slide, g, x, y, w, h) {
   const pct = !!g.pct;
-  const fmt = g.format || (pct ? "0%" : "#,##0");
+  // Pourcentages à la française : espace insécable avant le signe (« 48 % »).
+  // Une décimale : PowerPoint écrirait « 44.8% » selon la langue du poste. Les valeurs sont multipliées par 1 000
+  // et le format place une virgule littérale : 448 s'affiche « 44,8 % » partout.
+  const virgule = pct && /^0\.0%$/.test(g.format || "");
+  const echelle = virgule ? 1000 : 1;
+  const fmt = virgule ? "0\\,0\"\u00a0%\"" : pct ? (g.format || "0%").replace(/%$/, "\u00a0%") : (g.format || "#,##0");
   const commun = {
     x, y, w, h,
     catAxisLabelColor: HEX.dk2, valAxisLabelColor: HEX.dk2,
@@ -77,9 +83,11 @@ function graphique(slide, g, x, y, w, h) {
     valAxisLabelFormatCode: fmt, dataLabelFormatCode: fmt, dataLabelColor: HEX.dk1,
     showLegend: g.series.length > 1, legendPos: "t",
   };
-  if (g.valMax !== undefined) commun.valAxisMaxVal = g.valMax;
-  if (g.valMin !== undefined) commun.valAxisMinVal = g.valMin;
-  const data = g.series.map((s) => ({ name: s.name, labels: g.labels, values: s.values }));
+  if (g.valMax !== undefined) commun.valAxisMaxVal = g.valMax * echelle;
+  if (g.valMin !== undefined) commun.valAxisMinVal = g.valMin * echelle;
+  // Valeurs négatives : étiquettes des catégories au bord du graphique, pas sur la ligne du zéro.
+  if (g.labelsLow) commun.catAxisLabelPos = "low";
+  const data = g.series.map((s) => ({ name: s.name, labels: g.labels, values: s.values.map((v) => (virgule ? Math.round(v * echelle) : v)) }));
   if (g.kind === "line") {
     slide.addChart(pres.charts.LINE, data, {
       ...commun, chartColors: g.series.map((s) => TON[s.tone] || GRIS), lineSize: 2.5, lineDataSymbol: "circle", lineDataSymbolSize: 7,
@@ -88,16 +96,20 @@ function graphique(slide, g, x, y, w, h) {
   } else {
     const horiz = g.kind === "barH";
     const couleurs = g.series.length === 1 && g.highlight
-      ? g.labels.map((l) => (g.highlight.includes(l) ? TON[g.highlightTone || "focus"] : GRIS_CLAIR))
+      ? g.labels.map((l) => (g.highlight.includes(l) ? TON[g.highlightTone || "focus"] : TON[g.baseTone || "nuit"]))
+      : g.series.length === 1 && g.baseTone
+      ? g.labels.map(() => TON[g.baseTone])
       : g.series.map((s) => TON[s.tone] || GRIS);
     slide.addChart(pres.charts.BAR, data, {
       ...commun, barDir: horiz ? "bar" : "col", chartColors: couleurs, barGapWidthPct: 60,
-      showValue: true, dataLabelPosition: "outEnd", valAxisHidden: true, objectName: g.name,
+      // g.stacked : barres empilées, avec l'axe des valeurs visible et sans étiquette sur chaque morceau
+      barGrouping: g.stacked ? "stacked" : "clustered",
+      showValue: !g.stacked, dataLabelPosition: g.stacked ? "ctr" : "outEnd", valAxisHidden: !g.stacked, objectName: g.name,
     });
   }
 }
 
-const NIVEAU = { "Élevé": ROUGE, "Moyen": AMBRE, "Faible": VERT };
+const NIVEAU = { "Élevé": ROUGE, "Moyen": AMBRE, "Faible": VERT, "Dépassement": ROUGE, "Vigilance": AMBRE, "Conforme": VERT };
 
 for (const s of spec.slides) {
   if (s.type === "title") {

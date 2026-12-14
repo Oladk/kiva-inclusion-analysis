@@ -1,0 +1,483 @@
+{
+ "meta": {
+  "title": "Portefeuille Kiva en Afrique subsaharienne : le risque de concentration",
+  "author": "Ronald Oladé Dossou-Kohi",
+  "footer": "Risque de concentration | prêts Kiva en Afrique subsaharienne | décembre 2026"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "Microcrédit en Afrique subsaharienne : où se cache le risque de concentration",
+   "subtitle": "De 171 399 prêts Kiva à un tableau de suivi trimestriel pour un comité des risques",
+   "note": "Étude personnelle sur données publiques, réalisée comme une mission de conseil fictive. Ronald Oladé Dossou-Kohi, décembre 2026."
+  },
+  {
+   "type": "stats",
+   "title": "Quatre chiffres résument le risque",
+   "stats": [
+    {
+     "value": "24,6 %",
+     "label": "de l'argent va au Kenya, pour un seuil proposé de 20 %",
+     "tone": "mauvais"
+    },
+    {
+     "value": "12,7 %",
+     "label": "de l'argent va à un seul partenaire, Urwego Opportunity Bank au Rwanda (seuil proposé : 10 %)",
+     "tone": "mauvais"
+    },
+    {
+     "value": "45 %",
+     "label": "de l'argent est dans 6 pays où un seul partenaire porte plus de 60 % de l'argent du pays",
+     "tone": "mauvais"
+    },
+    {
+     "value": "−68 %",
+     "label": "d'argent publié au Mali dans les deux trimestres après le dernier prêt de son premier partenaire (région : −13 %)",
+     "tone": "nuit"
+    }
+   ],
+   "takeaway": "Au total, le portefeuille paraît diversifié : il se comporte comme 22,7 partenaires de même taille. Le risque se cache dans les pays : dans 6 des 9 pays qui pèsent plus de 3 %, l'argent repose surtout sur un seul partenaire."
+  },
+  {
+   "type": "process",
+   "title": "La démarche : mesurer, comparer à des seuils, puis éprouver",
+   "steps": [
+    {
+     "h": "Mesurer",
+     "t": "Part de chaque pays, partenaire, monnaie et secteur ; indice de Herfindahl et nombre équivalent."
+    },
+    {
+     "h": "Comparer",
+     "t": "Chaque part face à un seuil proposé, à fixer par le comité des risques."
+    },
+    {
+     "h": "Suivre",
+     "t": "Les mêmes indicateurs sur 14 trimestres, de 2014 à juin 2017."
+    },
+    {
+     "h": "Éprouver",
+     "t": "L'argent des pays dont le premier partenaire a cessé de publier, comparé à la région.",
+     "focus": true
+    },
+    {
+     "h": "Outiller",
+     "t": "Un tableau de suivi Excel : seuils modifiables, alertes, données brutes et nettoyées."
+    }
+   ],
+   "source": "Source : prêts Kiva publiés en Afrique subsaharienne (Kaggle, licence CC0), 171 399 prêts de janvier 2014 à juillet 2017 ; calculs de l'auteur. Parts de l'argent demandé, 12 derniers mois complets (juillet 2016 à juin 2017)."
+  },
+  {
+   "type": "chart",
+   "title": "Le Kenya pèse 24,6 % du portefeuille, au-dessus du seuil de 20 %",
+   "chart": {
+    "kind": "barH",
+    "pct": true,
+    "format": "0.0%",
+    "labels": [
+     "Tanzanie",
+     "Ghana",
+     "Sénégal",
+     "Mali",
+     "Ouganda",
+     "RD Congo",
+     "Rwanda",
+     "Kenya"
+    ],
+    "series": [
+     {
+      "name": "Part de l'argent, 12 derniers mois",
+      "values": [
+       0.0378,
+       0.0405,
+       0.0466,
+       0.0602,
+       0.0736,
+       0.0849,
+       0.1762,
+       0.2459
+      ]
+     }
+    ],
+    "highlight": [
+     "Kenya"
+    ],
+    "highlightTone": "mauvais",
+    "valMin": 0,
+    "valMax": 0.3
+   },
+   "heading": "Ce qu'il faut retenir",
+   "bullets": [
+    "Le Kenya dépasse 20 % dans 12 trimestres sur 14 (26 % sur 2014 à 2017).",
+    "Le portefeuille vaut 8,5 pays de même taille, sur 27.",
+    "En encours estimé, le Kenya pèse 35 % : ses prêts sont plus longs (14 mois contre 10).",
+    "L'argent du Kenya est réparti entre 23 partenaires : son risque est surtout celui du pays (hypothèse)."
+   ],
+   "source": "Source : prêts Kiva publiés en Afrique subsaharienne (Kaggle, licence CC0), 171 399 prêts de janvier 2014 à juillet 2017 ; calculs de l'auteur. Parts de l'argent demandé, 12 derniers mois complets (juillet 2016 à juin 2017)."
+  },
+  {
+   "type": "chart",
+   "title": "Urwego Opportunity Bank dépasse 10 % de l'argent dans 8 trimestres sur 14, dont les 4 derniers",
+   "chart": {
+    "kind": "line",
+    "pct": true,
+    "format": "0.0%",
+    "labels": [
+     "2014 T1",
+     "2014 T2",
+     "2014 T3",
+     "2014 T4",
+     "2015 T1",
+     "2015 T2",
+     "2015 T3",
+     "2015 T4",
+     "2016 T1",
+     "2016 T2",
+     "2016 T3",
+     "2016 T4",
+     "2017 T1",
+     "2017 T2"
+    ],
+    "series": [
+     {
+      "name": "Urwego Opportunity Bank",
+      "values": [
+       0.0164,
+       0.0709,
+       0.0696,
+       0.0543,
+       0.1171,
+       0.1121,
+       0.1554,
+       0.1147,
+       0.0997,
+       0.0506,
+       0.1197,
+       0.1084,
+       0.1355,
+       0.1447
+      ],
+      "tone": "nuit"
+     },
+     {
+      "name": "Seuil proposé (10 %)",
+      "values": [
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1
+      ],
+      "tone": "neutre"
+     }
+    ],
+    "valMin": 0,
+    "valMax": 0.2,
+    "labelsLow": true
+   },
+   "heading": "Ce qu'il faut retenir",
+   "bullets": [
+    "Premier prêt en janvier 2014 ; 7,1 % au 2e trimestre 2014.",
+    "Il porte 72 % de l'argent du Rwanda ; le Rwanda est passé de 2,4 % à 16,4 % du portefeuille.",
+    "Sa part dépend des mois retenus : 9,6 % en 2016, 14,0 % au 1er semestre 2017.",
+    "L'indice d'ensemble varie (16,7 à 27,8 partenaires équivalents) sans dire qui le fait bouger."
+   ],
+   "source": "Source : prêts Kiva publiés en Afrique subsaharienne (Kaggle, licence CC0), 171 399 prêts de janvier 2014 à juillet 2017 ; calculs de l'auteur. Argent demandé par trimestre de publication, du 1er trimestre 2014 au 2e trimestre 2017 (le 3e trimestre 2017 s'arrête au 26 juillet)."
+  },
+  {
+   "type": "chart",
+   "title": "Dans 6 pays, un seul partenaire porte plus de 60 % de l'argent",
+   "chart": {
+    "kind": "barH",
+    "pct": true,
+    "format": "0.0%",
+    "labels": [
+     "Kenya",
+     "Sierra Leone",
+     "Ouganda",
+     "Ghana",
+     "Rwanda",
+     "RD Congo",
+     "Tanzanie",
+     "Sénégal",
+     "Mali"
+    ],
+    "series": [
+     {
+      "name": "Part du premier partenaire dans l'argent du pays",
+      "values": [
+       0.2406,
+       0.4583,
+       0.4996,
+       0.602,
+       0.7227,
+       0.7597,
+       0.8157,
+       0.9019,
+       0.9968
+      ]
+     }
+    ],
+    "highlight": [
+     "Rwanda",
+     "RD Congo",
+     "Mali",
+     "Sénégal",
+     "Ghana",
+     "Tanzanie"
+    ],
+    "highlightTone": "mauvais",
+    "valMin": 0,
+    "valMax": 1.15
+   },
+   "heading": "Ce qu'il faut retenir",
+   "bullets": [
+    "Graphique : les 9 pays qui pèsent plus de 3 % du portefeuille.",
+    "Ces 6 pays : 45 % de l'argent (41 % sans le Ghana, juste au seuil).",
+    "La part portée par ces seuls partenaires : 35 % du portefeuille.",
+    "Mali : 99,7 % sur le RMCR, qui a pris le relais du partenaire silencieux depuis 2015."
+   ],
+   "source": "Source : prêts Kiva publiés en Afrique subsaharienne (Kaggle, licence CC0), 171 399 prêts de janvier 2014 à juillet 2017 ; calculs de l'auteur. Parts de l'argent demandé, 12 derniers mois complets (juillet 2016 à juin 2017)."
+  },
+  {
+   "type": "chart",
+   "title": "Au Mali, l'argent baisse de 68 % dans les deux trimestres après le dernier prêt du premier partenaire",
+   "chart": {
+    "kind": "bar",
+    "stacked": true,
+    "format": "0",
+    "labels": [
+     "2014 T1",
+     "2014 T2",
+     "2014 T3",
+     "2014 T4",
+     "2015 T1",
+     "2015 T2",
+     "2015 T3",
+     "2015 T4",
+     "2016 T1",
+     "2016 T2",
+     "2016 T3",
+     "2016 T4",
+     "2017 T1",
+     "2017 T2"
+    ],
+    "series": [
+     {
+      "name": "Partenaire n° 78 (milliers de $)",
+      "values": [
+       631,
+       859,
+       1112,
+       620,
+       302,
+       469,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "tone": "mauvais"
+     },
+     {
+      "name": "RMCR",
+      "values": [
+       0,
+       0,
+       0,
+       6,
+       279,
+       373,
+       242,
+       272,
+       393,
+       580,
+       433,
+       672,
+       809,
+       543
+      ],
+      "tone": "nuit"
+     },
+     {
+      "name": "Autres",
+      "values": [
+       0,
+       0,
+       3,
+       49,
+       28,
+       109,
+       8,
+       0,
+       153,
+       34,
+       0,
+       0,
+       8,
+       0
+      ],
+      "tone": "neutre"
+     }
+    ],
+    "labelsLow": true
+   },
+   "heading": "Ce qu'il faut retenir",
+   "bullets": [
+    "Le partenaire n° 78 portait 89 % de l'argent du pays ; dernier prêt le 05/06/2015.",
+    "Deux trimestres suivants : −68 % contre −13 % pour la région ; −71 % sur un an.",
+    "Même règle ailleurs : Congo, Togo et Soudan du Sud, de −30 % à −100 %.",
+    "40 des 92 partenaires actifs en 2014 n'ont rien publié depuis au moins un an."
+   ],
+   "source": "Source : prêts Kiva publiés en Afrique subsaharienne (Kaggle, licence CC0), 171 399 prêts de janvier 2014 à juillet 2017 ; calculs de l'auteur. Argent demandé par trimestre. Règle : partenaire sans prêt depuis 12 mois, qui portait plus de la moitié de l'argent du pays ; 2 trimestres après son dernier prêt contre les 4 d'avant."
+  },
+  {
+   "type": "table",
+   "title": "Le tableau d'alerte : deux seuils dépassés, et 6 pays portés par un seul partenaire",
+   "header": [
+    "Indicateur (12 derniers mois)",
+    "Valeur",
+    "Seuil proposé",
+    "État"
+   ],
+   "colW": [
+    4.4,
+    1.6,
+    1.6,
+    1.4
+   ],
+   "levelCols": [
+    3
+   ],
+   "rows": [
+    [
+     "Premier pays : Kenya",
+     "24,6 %",
+     "au plus 20 %",
+     "Dépassement"
+    ],
+    [
+     "Premier partenaire : Urwego Opportunity Bank",
+     "12,7 %",
+     "au plus 10 %",
+     "Dépassement"
+    ],
+    [
+     "Les 5 premiers partenaires",
+     "36,6 %",
+     "au plus 40 %",
+     "Vigilance"
+    ],
+    [
+     "Première monnaie : shilling kényan",
+     "23,5 %",
+     "au plus 25 %",
+     "Vigilance"
+    ],
+    [
+     "Nombre équivalent de partenaires",
+     "22,7",
+     "au moins 15",
+     "Conforme"
+    ],
+    [
+     "Pays portés à plus de 60 % par un seul partenaire (dont le Ghana, juste au seuil)",
+     "6 sur 9",
+     "aucun",
+     "Dépassement"
+    ],
+    [
+     "Ouganda : part du premier partenaire",
+     "50,0 %",
+     "au plus 60 %",
+     "Vigilance"
+    ]
+   ],
+   "fontSize": 12,
+   "source": "Seuils proposés par l'analyste, à fixer par le comité des risques. Orange : vigilance, au-delà de 80 % du seuil. Le tableau de suivi Excel recalcule les états quand on change un seuil."
+  },
+  {
+   "type": "table",
+   "title": "Le plan d'action",
+   "header": [
+    "Action",
+    "Pour qui",
+    "Délai",
+    "Indicateur de suivi"
+   ],
+   "colW": [
+    4.6,
+    1.5,
+    1.0,
+    1.9
+   ],
+   "rows": [
+    [
+     "1. Adopter les seuils et le tableau de suivi ; le revoir chaque trimestre",
+     "Comité des risques",
+     "Prochain comité",
+     "Nombre de dépassements"
+    ],
+    [
+     "2. Orienter le nouvel argent hors du Kenya jusqu'à repasser sous 20 %, sans couper les prêts en cours",
+     "Investissements",
+     "2 trimestres",
+     "Part du Kenya"
+    ],
+    [
+     "3. Plafonner le nouvel argent vers Urwego Opportunity Bank et demander ses chiffres de remboursement",
+     "Risques",
+     "1 trimestre",
+     "Part du partenaire, sous 10 %"
+    ],
+    [
+     "4. Pour Rwanda, RD Congo, Mali, Sénégal, Ghana et Tanzanie : un deuxième partenaire ou un plafond par pays",
+     "Investissements",
+     "1 an",
+     "Part du premier partenaire, sous 60 %"
+    ],
+    [
+     "5. Demander à Kiva pourquoi 40 partenaires n'ont rien publié depuis un an, et les retards de remboursement par partenaire",
+     "Risques",
+     "1 trimestre",
+     "Données reçues"
+    ]
+   ],
+   "fontSize": 11,
+   "source": "Sans données de remboursement, ce tableau mesure l'exposition, pas encore le risque de perte."
+  },
+  {
+   "type": "bullets",
+   "title": "Limites et prochaines étapes",
+   "bullets": [
+    {
+     "text": "Limites",
+     "bold": true
+    },
+    "Ni remboursements ni défauts dans le fichier : on mesure où est l'argent, pas ce qu'il risque de perdre.",
+    "Avec le montant financé plutôt que demandé, rien ne change (Kenya 24,3 %, Urwego Opportunity Bank 12,5 %). L'encours est estimé.",
+    "Un partenaire silencieux n'a pas forcément fait défaut : 8 partenaires encore actifs ont déjà fait une pause de plus d'un an.",
+    "Seuils proposés par l'analyste, pas des normes. Les baisses dans les pays sont des associations (4 cas), pas une preuve de cause.",
+    {
+     "text": "Prochaines étapes",
+     "bold": true
+    },
+    "Ajouter le portefeuille à risque à 30 jours de chaque partenaire, quand Kiva le fournit.",
+    "Relancer le tableau chaque trimestre avec les nouvelles données (arrêtées ici en juillet 2017)."
+   ],
+   "source": "Source : prêts Kiva publiés en Afrique subsaharienne (Kaggle, licence CC0), 171 399 prêts de janvier 2014 à juillet 2017 ; calculs de l'auteur. Parts de l'argent demandé, 12 derniers mois complets (juillet 2016 à juin 2017)."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Versions testées pour le cas 2 (Python 3.14.7, Windows)
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+openpyxl==3.1.5
+pywin32==312
+kaggle==2.2.5

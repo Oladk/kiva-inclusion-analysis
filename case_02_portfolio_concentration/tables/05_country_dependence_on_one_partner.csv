@@ -1,0 +1,28 @@
+iso3,share_of_portfolio,partners,top_partner_id,top_partner_share_in_country,top_partner,portfolio_share_on_one_partner,judged,alert
+KEN,0.2459,23,202,0.2406,One Acre Fund,0.0592,True,False
+RWA,0.1762,7,161,0.7227,Urwego Opportunity Bank,0.1273,True,True
+COD,0.0849,2,160,0.7597,Hekima,0.0645,True,True
+UGA,0.0736,10,163,0.4996,HOFOKAM,0.0368,True,False
+MLI,0.0602,2,438,0.9968,Réseau de Micro-institutions de Croissance de Revenus (RMCR),0.06,True,True
+SEN,0.0466,3,105,0.9019,CAURIE Microfinance,0.042,True,True
+GHA,0.0405,14,231,0.602,ID Ghana,0.0244,True,True
+TZA,0.0378,11,87,0.8157,Tujijenge Tanzania,0.0309,True,True
+SLE,0.0354,5,148,0.4583,Association for Rural Development (ARD),0.0162,True,False
+BFA,0.0264,2,398,0.5979,Agence Communautaire pour le Financement de la Micro Entreprise (ACFIME),0.0158,False,False
+ZWE,0.0238,4,367,0.674,Thrive Microfinance,0.016,False,False
+NGA,0.0211,3,288,0.9099,Babban Gona Farmers Organization,0.0192,False,False
+MWI,0.0183,3,381,0.6641,MicroLoan Foundation (MLF) Malawi,0.0122,False,False
+MOZ,0.0181,4,23,0.7985,Hluvuku-Adsema,0.0145,False,False
+MDG,0.016,3,359,0.471,Vahatra,0.0075,False,False
+LBR,0.0154,1,182,1.0,BRAC Liberia,0.0154,False,False
+CMR,0.0149,2,217,0.8299,ACEP Cameroun,0.0124,False,False
+TGO,0.0142,1,296,1.0,Assilassimé Solidarité,0.0142,False,False
+ZMB,0.0096,6,210,0.4227,Zoona,0.0041,False,False
+BDI,0.0082,1,162,1.0,Turame Community Finance,0.0082,False,False
+LSO,0.0064,1,452,1.0,African Clean Energy (ACE),0.0064,False,False
+ZAF,0.0018,1,445,1.0,Siza Capital,0.0018,False,False
+BEN,0.0012,1,478,1.0,MCE Social Capital,0.0012,False,False
+CIV,0.0012,1,478,1.0,MCE Social Capital,0.0012,False,False
+SSD,0.0012,1,509,1.0,"N/A, direct to Global Trauma Project",0.0012,False,False
+SOM,0.0005,1,325,1.0,Kaaba Microfinance Institution,0.0005,False,False
+NAM,0.0002,1,437,1.0,Elephant Energy,0.0002,False,False
